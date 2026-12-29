@@ -1,4 +1,20 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "title": "[2026년 IT 10대 뉴스⑨] 카카오는 족쇄 벗고 네이버는 100억달러 AI 동맹",
+   "link": "https://www.econovill.com/news/articleView.html?idxno=762683",
+   "date": "Tue, 29 Dec 2026 18:02:00 +0900"
+  },
+  {
+   "title": "네이버·NHN 이어 카카오클라우드도 해킹 당해…정보 유출",
+   "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291628007070214",
+   "date": "Tue, 29 Dec 2026 16:42:00 +0900"
+  },
+  {
+   "title": "네이버, 로봇 학습데이터 기업 잇단 투자…“데이터 확보엔 별도 계약 ...",
+   "link": "https://sateconomy.co.kr/news/view/1065589860983150",
+   "date": "Tue, 29 Dec 2026 14:40:00 +0900"
+  }
+ ],
  "last_digest": "2026-12-29T08:00:00+09:00"
 }
